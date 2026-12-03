@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MECH 223 · Muddiest Point 27 study guide (Wed Dec 2)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/400-italic.css">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #444;
+    --rule: #b31b1b;
+    --paper: #fbfaf4;
+    --panel: #f4f1e8;
+    --line: #d8d2c4;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 18px; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Latin Modern Roman", "Latin Modern Roman 10", "Computer Modern Serif",
+      "STIX Two Text", "Libertinus Serif", "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
+    line-height: 1.62;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    word-spacing: normal;
+    letter-spacing: normal;
+  }
+  .article {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2.2rem 1.4rem 3.5rem;
+  }
+  .kicker {
+    font-family: "Latin Modern Roman", Palatino, serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--rule);
+    margin: 0 0 0.35rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-style: italic;
+    margin: 0 0 1.1rem;
+  }
+  hr.top {
+    border: 0;
+    border-top: 2.2px solid var(--rule);
+    margin: 0 0 1.25rem;
+  }
+  h2 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    margin: 1.8rem 0 0.55rem;
+    padding-bottom: 0.18rem;
+    border-bottom: 0.6px solid var(--line);
+  }
+  h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: 1.2rem 0 0.4rem;
+  }
+  p, li { margin: 0 0 0.72rem; }
+  ol, ul { padding-left: 1.35rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.6rem 0 1rem;
+    font-size: 0.92rem;
+    background: #fff;
+  }
+  th, td {
+    border: 0.6px solid var(--line);
+    padding: 0.42rem 0.55rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--panel); font-weight: 700; }
+  .eqbox {
+    background: #fff;
+    border-left: 3px solid var(--rule);
+    padding: 0.45rem 0.85rem 0.55rem;
+    margin: 0.8rem 0 1rem;
+    overflow-x: auto;
+  }
+  .eqbox .katex-display { margin: 0.35em 0; }
+  code {
+    font-family: "Latin Modern Mono", "Latin Modern Mono 10", "Courier New", monospace;
+    font-size: 0.9em;
+    background: var(--panel);
+    padding: 0.05em 0.28em;
+  }
+  .note {
+    background: var(--panel);
+    border: 0.6px solid var(--line);
+    padding: 0.7rem 0.85rem;
+    margin: 0.9rem 0 1.1rem;
+  }
+  .comments li { margin-bottom: 0.55rem; }
+  .stepbox {
+    background: #fff;
+    border: 0.6px solid var(--line);
+    padding: 0.7rem 0.9rem;
+    margin: 0.8rem 0 1rem;
+  }
+  .stepbox ol { margin: 0.4rem 0 0.2rem; padding-left: 1.5rem; }
+  .stepbox li { margin-bottom: 0.45rem; }
+  figure {
+    margin: 1rem 0 1.2rem;
+  }
+  figure img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    background: #fff;
+    border: 0.6px solid var(--line);
+  }
+  figcaption {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-top: 0.45rem;
+    font-style: italic;
+    line-height: 1.45;
+  }
+  @media print {
+    body { background: #fff; }
+    .article { max-width: none; padding: 0; }
+    figure img { break-inside: avoid; }
+  }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  details { margin: 0 0 1rem; }
+  summary { cursor: pointer; font-weight: 700; }
+</style>
+</head>
+<body>
+<article class="article">
+  <p class="kicker">MECH 223-002 · Fall 2026 · Week 15</p>
+  <h1>Muddiest Point 27 study guide</h1>
+  <p class="subtitle">Wednesday, Dec 2. Composite moments of inertia (Exam 3 review).</p>
+  <hr class="top">
+
+  <p>Composite moment-of-inertia problems come down to bookkeeping: every part must be expressed about the <em>same</em> global axis before you add, and tabulated shapes ship two different \(I\) values depending on which axis the table means. Wednesday’s class was Exam 3 review over Chapters 6 and 9; this page answers the five Muddiest Point responses that named a sticking point (15 submissions total). Most of you found the session clear—use this as targeted practice, not a redo of the whole chapter.</p>
+
+  <h2>Snapshot</h2>
+  <table>
+    <caption class="sr-only">MP27 theme counts</caption>
+    <thead><tr><th scope="col">Theme</th><th scope="col">\(n\)</th><th scope="col">Section</th></tr></thead>
+    <tbody>
+      <tr><td>Quarter-circle tabulated \(I_x\)</td><td>1</td><td>1</td></tr>
+      <tr><td>Centroids, then \(d\), then parallel axis</td><td>1</td><td>2</td></tr>
+      <tr><td>Composite close-out (same axis, holes)</td><td>1</td><td>3</td></tr>
+      <tr><td>More composite practice</td><td>2</td><td>4–6</td></tr>
+      <tr><td>Clear / no muddy point</td><td>10</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What you told us Wednesday (summarized)</h2>
+  <p>Summarized, not quoted, because this page is on the open web.</p>
+  <ul class="comments">
+    <li>Most of you said the review was clear; several responses were positive without a specific muddiest point.</li>
+    <li>One of you wanted the link between \(\pi R^4/16\) at the flat edge and the centroidal form \(R^4(\pi/16 - 4/(9\pi))\) spelled out step by step.</li>
+    <li>One of you is still tightening how centroids are chosen for non-rectangular parts before shifting to a global axis.</li>
+    <li>One of you noted the end-of-problem reminder: bring every piece back to one axis and subtract holes correctly.</li>
+    <li>Two of you asked for more worked composites at a pace that lets the parallel-axis steps become automatic.</li>
+  </ul>
+
+  <div class="note" id="start-here">
+    <p><strong>Start here.</strong> Skim Section 1 (table axes + one algebra line). Do Example A numerically—watch the wrong shortcut at the end. Then read Section 3 (checklist) and work Example B with the table open. Example C is a different unit system and shape. Finish with the self-check problems.</p>
+  </div>
+
+  <h2>1. Quarter circle in the table: which axis?</h2>
+  <p>For a quarter-circular area of radius \(R\), a standard table may list \(I_x = \pi R^4/16\) about an axis along the <strong>flat edge</strong>, or \(I_x = R^4(\pi/16 - 4/(9\pi))\) about the <strong>centroidal</strong> axis parallel to that edge. They describe the same shape, but different reference axes.</p>
+
+  <figure id="fig-quarter">
+    <img src="img/mp27-fig1-quarter-axes.svg" width="820" height="520" alt="Quarter circle with the flat-edge axis, centroidal axis, distance d from edge to centroid, and a parallel axis below the flat edge.">
+    <figcaption>Read the table caption: edge axis versus centroidal axis, then use \(I = I_c + A d^2\) with the right \(d\).</figcaption>
+  </figure>
+
+  <p>Let \(A = \pi R^2/4\) and \(d = 4R/(3\pi)\) (centroid distance from the flat edge). The parallel-axis link is</p>
+  <div class="eqbox">\[
+  I_{\text{edge}} = I_c + A d^2
+  \qquad\Rightarrow\qquad
+  I_c = I_{\text{edge}} - A d^2.
+  \]</div>
+  <p>With \(I_{\text{edge}} = \pi R^4/16\), expand algebraically:</p>
+  <div class="eqbox">\[
+  \begin{aligned}
+  I_c &= \frac{\pi R^4}{16} - \frac{\pi R^2}{4}\left(\frac{4R}{3\pi}\right)^2 \\
+  &= \frac{\pi R^4}{16} - \frac{\pi R^2}{4}\cdot\frac{16 R^2}{9\pi^2}
+  = \frac{\pi R^4}{16} - \frac{4 R^4}{9\pi} \\
+  &= R^4\left(\frac{\pi}{16} - \frac{4}{9\pi}\right).
+  \end{aligned}
+  \]</div>
+  <p><strong>Decision rule:</strong> before you plug in a table value, ask which axis it uses. If the entry is about an edge and your global axis is elsewhere, step to the centroid first (subtract \(A d^2\) if you started from the edge value), then add \(A d^2\) out to the global axis.</p>
+  <p><strong>Semicircle (brief).</strong> A semicircular area often lists \(\pi R^4/8\) about the diameter and \(R^4(\pi/8 - 8/(9\pi))\) about the centroidal axis parallel to the diameter, with \(d = 4R/(3\pi)\) and \(A = \pi R^2/2\). Same parallel-axis story.</p>
+
+  <h2>2. Centroids first, then \(d\), then shift</h2>
+  <p>For each part, locate \((\bar{x}_i, \bar{y}_i)\) from the table or symmetry (quarter circle: \(4R/(3\pi)\) from each straight edge; a bottom-corner notch whose straight edges lie on the plate edges uses that same \(4R/(3\pi)\) from the base and from the side; semicircle from the diameter: \(4R/(3\pi)\); triangle: \(h/3\) from the base). Measure \(d\) as the perpendicular distance between that part’s centroidal axis and the global axis (\(d\) for \(I_x\) is vertical; for \(I_y\) horizontal). Then</p>
+  <div class="eqbox">\[
+  I = I_c + A d^2.
+  \]</div>
+  <p>If the global axis is the composite centroidal axis, build a centroid table first (\(A_i\), \(\bar{y}_i\), \(A_i\bar{y}_i\)) to find \(\bar{y}\), then use \(d_i = |\bar{y}_i - \bar{y}|\) for the parallel-axis shift.</p>
+
+  <h2>3. Composite close-out checklist</h2>
+  <div class="stepbox">
+    <ol>
+      <li><strong>Same axis:</strong> every term in the sum is \(I\) about the <em>same</em> global axis (usually the base or a centroidal axis you named).</li>
+      <li><strong>Holes and cutouts:</strong> compute the removed piece as its own \(I_c + A d^2\) with positive \(A\), then <strong>subtract</strong> that whole term.</li>
+      <li><strong>Units:</strong> keep mm\(^4\), in\(^4\), etc. consistent in one problem.</li>
+      <li><strong>Sense check:</strong> composite \(I\) should be smaller than the solid bounding rectangle when material is removed; centroid should lie inside the remaining metal for a single connected piece.</li>
+    </ol>
+  </div>
+
+  <h2>4. Example A — quarter circle, table translation (\(R = 45\) mm)</h2>
+  <p>All lengths in millimeters. Verify the table link with numbers, then shift to an axis \(50\) mm below the flat edge.</p>
+  <div class="eqbox">\[
+  A = \frac{\pi R^2}{4} = 1.59\times 10^3\ \text{mm}^2
+  \qquad
+  d = \frac{4R}{3\pi} = 19.1\ \text{mm}
+  \]</div>
+  <div class="eqbox">\[
+  I_{\text{edge}} = \frac{\pi R^4}{16} = 8.05\times 10^5\ \text{mm}^4
+  \qquad
+  I_c = R^4\left(\frac{\pi}{16} - \frac{4}{9\pi}\right) = 2.25\times 10^5\ \text{mm}^4
+  \]</div>
+  <p>Check: \(I_c + A d^2 = 8.05\times 10^5\) mm\(^4 = I_{\text{edge}}\).</p>
+  <p>Parallel axis \(50\) mm below the flat edge (through centroid first): \(d_{\text{tot}} = d + 50 = 69.1\) mm.</p>
+  <div class="eqbox">\[
+  I = I_c + A d_{\text{tot}}^2 = 7.82\times 10^6\ \text{mm}^4.
+  \]</div>
+  <p><strong>Wrong shortcut:</strong> \(I_{\text{edge}} + A(50)^2 = 4.78\times 10^6\) mm\(^4\)—only about \(61\%\) of the correct value, because the \(50\) mm must be measured from the centroid, not from the flat edge.</p>
+
+  <h2>5. Example B — rectangular plate with quarter-circle notch</h2>
+  <p>A \(180 \times 120\) mm plate has a quarter-circle notch of \(R = 40\) mm cut from the bottom-right corner: the notch’s straight edges lie on the base and the right side, with the arc bulging into the plate (global \(x\)-axis along the bottom). Find \(\bar{y}\), \(I\) about the base, and \(\bar{I}_x\) about the centroidal axis.</p>
+
+  <figure id="fig-notch">
+    <img src="img/mp27-fig2-plate-notch.svg" width="880" height="560" alt="Rectangular plate with a quarter-circle notch at the bottom-right corner and the global base axis labeled.">
+    <figcaption>The notch centroid is \(4R/(3\pi)\) above the base and the same distance in from the right edge.</figcaption>
+  </figure>
+
+  <div class="note">
+    <p>The notch’s flat edge sits on the base, so the tabulated edge value \(\pi R^4/16\) is already \(I\) about the global base axis. Equivalently, \(I_{c,\text{notch}} + A_{\text{notch}}\bar{y}_{\text{notch}}^2 = 1.405\times 10^5 + (1257)(16.98)^2 = 5.03\times 10^5\) mm\(^4\)—the same check as Section 1.</p>
+  </div>
+
+  <table>
+    <caption class="sr-only">Composite moment table, Example B</caption>
+    <thead>
+      <tr><th>Part</th><th>\(A\) (mm\(^2\))</th><th>\(\bar{y}_i\) (mm)</th><th>\(A_i\bar{y}_i\)</th><th>\(I_c\) (mm\(^4\))</th><th>\(d\) (mm)</th><th>\(A d^2\) (mm\(^4\))</th><th>\(I\) about base</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Full rectangle</td><td>21\,600</td><td>60</td><td>\(1.296\times 10^6\)</td><td>\(2.59\times 10^7\)</td><td>60</td><td>\(7.78\times 10^7\)</td><td>\(1.04\times 10^8\)</td></tr>
+      <tr><td>Notch (subtract)</td><td>1257</td><td>16.98</td><td>\(2.13\times 10^4\)</td><td>\(1.405\times 10^5\)</td><td>16.98</td><td>\(3.62\times 10^5\)</td><td>\(-5.03\times 10^5\)</td></tr>
+      <tr><td><strong>Composite</strong></td><td><strong>\(2.0343\times 10^4\)</strong></td><td><strong>\(\bar{y}=62.66\)</strong></td><td></td><td></td><td></td><td></td><td><strong>\(1.0318\times 10^8\)</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="eqbox">\[
+  I_{\text{base}} = \frac{W H^3}{3} - \frac{\pi R^4}{16}
+  = 1.0368\times 10^8 - 5.027\times 10^5 = 1.0318\times 10^8\ \text{mm}^4.
+  \]</div>
+  <p>Centroidal moment about the horizontal axis through \(\bar{y} = 62.66\) mm:</p>
+  <div class="eqbox">\[
+  \bar{I}_x = I_{\text{base}} - A \bar{y}^2 = 1.0318\times 10^8 - (2.0343\times 10^4)(62.66)^2 = 2.331\times 10^7\ \text{mm}^4.
+  \]</div>
+
+  <h2>6. Example C — built-up section (inches)</h2>
+  <p>Symmetry about the vertical centerline. Web \(3.5 \times 11\) in (bottom at \(y=0\)), flange \(11 \times 2.25\) in on top, semicircular foot \(R = 2.5\) in with flat on \(y=0\).</p>
+
+  <figure id="fig-builtup">
+    <img src="img/mp27-fig3-builtup.svg" width="820" height="480" alt="Built-up T-like section with rectangular web and flange and a semicircular foot on the base.">
+    <figcaption>Centroid \(\bar{y} = 6.86\) in from the reference base; then \(\bar{I}_x\) from parallel-axis sums about that centroidal axis.</figcaption>
+  </figure>
+
+  <table>
+    <thead><tr><th>Part</th><th>\(A_i\) (in\(^2\))</th><th>\(\bar{y}_i\) (in)</th><th>\(A_i\bar{y}_i\)</th></tr></thead>
+    <tbody>
+      <tr><td>Web</td><td>38.50</td><td>5.500</td><td>211.75</td></tr>
+      <tr><td>Flange</td><td>24.75</td><td>12.125</td><td>300.09</td></tr>
+      <tr><td>Semicircle</td><td>9.817</td><td>\(-1.061\)</td><td>\(-10.42\)</td></tr>
+      <tr><td><strong>Σ</strong></td><td><strong>73.07</strong></td><td></td><td><strong>501.42</strong></td></tr>
+    </tbody>
+  </table>
+  <p>\(\bar{y} = 501.42/73.07 = 6.862\) in (6.86 in to three figures). Transfer each part to that centroidal axis with \(d_i = |\bar{y}_i - \bar{y}|\):</p>
+  <div class="eqbox">\[
+  \begin{aligned}
+  \bar{I}_x &= 459.7 + 695.8 + 620.7 = 1776\ \text{in}^4 \\
+  \bar{I}_y &= 39.30 + 249.6 + 15.34 = 304\ \text{in}^4\quad\text{(symmetry about centerline)}.
+  \end{aligned}
+  \]</div>
+
+  <h2>How to practice</h2>
+  <p>Rebuild Example B from a blank page without looking—centroid table, then \(I\) about the base, then \(\bar{I}_x\). When that feels routine, change one dimension or swap the notch to a semicircle and repeat. The goal is automatic “centroid → \(d\) → same axis → subtract holes,” not memorizing one plate size.</p>
+
+  <h2>Self-check</h2>
+
+  <p><strong>Problem A.</strong> A quarter circle has \(R = 35\) mm. What is \(I_x\) about the flat edge?</p>
+  <details><summary>Answer</summary>
+    <p>\(I_{\text{edge}} = \pi R^4/16 = 2.95\times 10^5\) mm\(^4\).</p>
+  </details>
+
+  <p><strong>Problem B (table axis).</strong> For a quarter circle \(R = 28\) mm, the table gives \(I_x = 3.37\times 10^4\) mm\(^4\). Is that about the flat edge or the centroidal axis parallel to it?</p>
+  <details><summary>Answer</summary>
+    <p>Centroidal: \(R^4(\pi/16 - 4/(9\pi)) = 3.37\times 10^4\) mm\(^4\). The flat-edge value would be \(\pi R^4/16 = 1.21\times 10^5\) mm\(^4\).</p>
+  </details>
+
+  <p><strong>Problem C.</strong> A \(100 \times 50\) mm plate has a \(R = 25\) mm quarter-circle notch at the bottom-right corner (same style as Example B). Find \(\bar{y}\) from the bottom.</p>
+  <details><summary>Answer</summary>
+    <p>\(\bar{y} = 26.6\) mm (hole centroid at \(4R/(3\pi) = 10.6\) mm from the base).</p>
+  </details>
+
+  <p><strong>Problem D.</strong> A \(90 \times 60\) mm plate has a circular hole of radius \(12\) mm centered at \((72, 30)\) mm. Find \(I_x\) about the bottom edge.</p>
+  <details><summary>Answer</summary>
+    <p>Subtract the hole: \(I_{\text{hole}} = \pi r^4/4 + (\pi r^2)(30)^2\). \(I_{\text{base}} = 90(60)^3/3 - I_{\text{hole}} = 6.06\times 10^6\) mm\(^4\).</p>
+  </details>
+
+  <h2>Getting ready for Exam 3</h2>
+  <p>Exam 3 is <strong>Wednesday, Dec 16, 1:00–3:00 PM</strong>; the room will be posted on Canvas—check the course site rather than relying on this page for the location. Practice exams and review problems for Chapters 6 and 9 are in the <strong>Week 15</strong> module on Canvas: <a href="https://mynu.instructure.com/courses/20760/modules#module_464899" target="_blank" rel="noopener">Week 15 module link</a>. Composite moments of inertia are excellent review for the inertia part of the exam; we are not listing specific exam items here beyond that.</p>
+
+  <p style="margin-top:1.8rem; color:var(--muted); font-size:0.88rem;">Page built Dec 3, 2026. Questions? Office hours or Canvas.</p>
+
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+</body>
+</html>
