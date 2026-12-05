@@ -14,8 +14,8 @@
     <circle cx="489.1" cy="309.1" r="4" fill="#b31b1b"/>
     <line x1="489.1" y1="309.1" x2="489.1" y2="360" stroke="#444" stroke-width="1" stroke-dasharray="3 3"/>
     <text x="552" y="312" font-family="Palatino, serif" font-size="11" fill="#444">ȳ hole = 17.0 mm</text>
-    <circle cx="270" cy="172" r="4" fill="#0071E3"/>
-    <line x1="270" y1="172" x2="270" y2="360" stroke="#0071E3" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="256.5" cy="172" r="4" fill="#0071E3"/>
+    <line x1="256.5" y1="172" x2="256.5" y2="360" stroke="#0071E3" stroke-width="1" stroke-dasharray="3 3"/>
     <text x="282" y="155" font-family="Palatino, serif" font-size="11" fill="#0071E3">ȳ = 62.66 mm</text>
   </g>
   <text x="440" y="538" text-anchor="middle" font-family="Palatino, serif" font-size="12" fill="#444" font-style="italic">The notch centroid is 4R/(3π) above the base and the same distance in from the right edge.</text>
