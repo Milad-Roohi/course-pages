@@ -222,7 +222,7 @@
       <li><strong>Same axis:</strong> every term in the sum is \(I\) about the <em>same</em> global axis (usually the base or a centroidal axis you named).</li>
       <li><strong>Holes and cutouts:</strong> compute the removed piece as its own \(I_c + A d^2\) with positive \(A\), then <strong>subtract</strong> that whole term.</li>
       <li><strong>Units:</strong> keep mm\(^4\), in\(^4\), etc. consistent in one problem.</li>
-      <li><strong>Sense check:</strong> composite \(I\) should be smaller than the solid bounding rectangle when material is removed; centroid should lie inside the remaining metal for a single connected piece.</li>
+      <li><strong>Sense check:</strong> Removing material reduces the area moment of inertia about the same reference axis. The centroid lies within the shape’s convex hull, but it need not lie in the material: a ring’s centroid is in its hole.</li>
     </ol>
   </div>
 
@@ -243,7 +243,7 @@
   <div class="eqbox">\[
   I = I_c + A d_{\text{tot}}^2 = 7.82\times 10^6\ \text{mm}^4.
   \]</div>
-  <p><strong>Wrong shortcut:</strong> \(I_{\text{edge}} + A(50)^2 = 4.78\times 10^6\) mm\(^4\)—only about \(61\%\) of the correct value, because the \(50\) mm must be measured from the centroid, not from the flat edge.</p>
+  <p><strong>Wrong shortcut:</strong> \(I_{\text{edge}} + A(50)^2 = 4.78\times 10^6\) mm\(^4\)—only about \(61\%\) of the correct value, because the parallel-axis theorem starts with \(I_c\) and uses the distance from the centroidal axis to the target axis. Here that distance is \(19.1 + 50 = 69.1\) mm; the given \(50\) mm is measured from the flat edge.</p>
 
   <h2>5. Example B — rectangular plate with quarter-circle notch</h2>
   <p>A \(180 \times 120\) mm plate has a quarter-circle notch of \(R = 40\) mm cut from the bottom-right corner: the notch’s straight edges lie on the base and the right side, with the arc bulging into the plate (global \(x\)-axis along the bottom). Find \(\bar{y}\), \(I\) about the base, and \(\bar{I}_x\) about the centroidal axis.</p>
