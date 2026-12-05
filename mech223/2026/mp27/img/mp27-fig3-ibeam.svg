@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480">
+  <rect width="820" height="480" fill="#fbfaf4"/>
+  <text x="410" y="34" text-anchor="middle" font-family="Palatino, serif" font-size="15" fill="#444">Unequal I-beam: top flange, web, and wider bottom flange (Example C)</text>
+  <!-- Scale 28 px/in. Origin of group = top-left of the bounding box (9 x 11.5 in). -->
+  <g transform="translate(230,62)">
+    <!-- Top flange 5 x 1.5 in: x=(9-5)/2*28=56, y=0, w=140, h=42 -->
+    <rect x="56" y="0" width="140" height="42" fill="#f4f1e8" stroke="#1a1a1a" stroke-width="2"/>
+    <!-- Web 1.5 x 8 in: x=(9-1.5)/2*28=105, y=42, w=42, h=224 -->
+    <rect x="105" y="42" width="42" height="224" fill="#f4f1e8" stroke="#1a1a1a" stroke-width="2"/>
+    <!-- Bottom flange 9 x 2 in: x=0, y=266, w=252, h=56 -->
+    <rect x="0" y="266" width="252" height="56" fill="#f4f1e8" stroke="#1a1a1a" stroke-width="2"/>
+    <!-- Reference y=0 at bottom of bottom flange: y=322 -->
+    <line x1="-24" y1="322" x2="340" y2="322" stroke="#b31b1b" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="340" y="310" text-anchor="end" font-family="Palatino, serif" font-size="12" fill="#b31b1b">Reference y = 0</text>
+    <!-- Centroidal axis at 4.55 in above base: 4.55*28=127.4, y=322-127.4=194.6 -->
+    <line x1="-8" y1="194.6" x2="320" y2="194.6" stroke="#0071E3" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="328" y="199" font-family="Palatino, serif" font-size="12" fill="#0071E3">Centroidal axis, ȳ = 4.55 in</text>
+    <text x="68" y="27" font-family="Palatino, serif" font-size="12" fill="#444">5 × 1.5 in</text>
+    <text x="155" y="160" font-family="Palatino, serif" font-size="12" fill="#444">1.5 × 8 in web</text>
+    <text x="16" y="300" font-family="Palatino, serif" font-size="12" fill="#444">9 × 2 in</text>
+  </g>
+  <text x="410" y="458" text-anchor="middle" font-family="Palatino, serif" font-size="12" fill="#444" font-style="italic">Find ȳ first, then Ī_x from I_c + A d² sums about the horizontal centroidal axis.</text>
+</svg>

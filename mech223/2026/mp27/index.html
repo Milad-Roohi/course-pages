@@ -180,7 +180,7 @@
   </ul>
 
   <div class="note" id="start-here">
-    <p><strong>Start here.</strong> Skim Section 1 (table axes + one algebra line). Do Example A numerically—watch the wrong shortcut at the end. Then read Section 3 (checklist) and work Example B with the table open. Example C is a different unit system and shape. Finish with the self-check problems.</p>
+    <p><strong>Start here.</strong> Skim Section 1 (table axes + one algebra line). Do Example A numerically—watch the wrong shortcut at the end. Then read Section 3 (checklist) and work Example B with the table open. Example C is a different unit system and an unequal I-beam. Finish with the self-check problems.</p>
   </div>
 
   <h2>1. Quarter circle in the table: which axis?</h2>
@@ -277,29 +277,35 @@
   \bar{I}_x = I_{\text{base}} - A \bar{y}^2 = 1.0318\times 10^8 - (2.0343\times 10^4)(62.66)^2 = 2.331\times 10^7\ \text{mm}^4.
   \]</div>
 
-  <h2>6. Example C — built-up section (inches)</h2>
-  <p>Symmetry about the vertical centerline. Web \(3.5 \times 11\) in (bottom at \(y=0\)), flange \(11 \times 2.25\) in on top, semicircular foot \(R = 2.5\) in with flat on \(y=0\).</p>
+  <h2>6. Example C — unequal I-beam (inches)</h2>
+  <p>Symmetry about the vertical centerline. Bottom flange \(9 \times 2\) in (bottom at \(y=0\)), web \(1.5 \times 8\) in, top flange \(5 \times 1.5\) in. The three rectangles meet face to face and do not overlap.</p>
 
-  <figure id="fig-builtup">
-    <img src="img/mp27-fig3-builtup.svg" width="820" height="480" alt="Built-up T-like section with rectangular web and flange and a semicircular foot on the base.">
-    <figcaption>Centroid \(\bar{y} = 6.86\) in from the reference base; then \(\bar{I}_x\) from parallel-axis sums about that centroidal axis.</figcaption>
+  <figure id="fig-ibeam">
+    <img src="img/mp27-fig3-ibeam.svg" width="820" height="480" alt="Unequal I-beam: a 5 by 1.5 inch top flange, a 1.5 by 8 inch web, and a 9 by 2 inch bottom flange, with the reference base at y equals 0 and the centroidal axis at 4.55 inches.">
+    <figcaption>Centroid \(\bar{y} = 4.55\) in from the reference base; then \(\bar{I}_x\) from \(I_c + A d^2\) sums about that centroidal axis.</figcaption>
   </figure>
 
   <table>
     <thead><tr><th>Part</th><th>\(A_i\) (in\(^2\))</th><th>\(\bar{y}_i\) (in)</th><th>\(A_i\bar{y}_i\)</th></tr></thead>
     <tbody>
-      <tr><td>Web</td><td>38.50</td><td>5.500</td><td>211.75</td></tr>
-      <tr><td>Flange</td><td>24.75</td><td>12.125</td><td>300.09</td></tr>
-      <tr><td>Semicircle</td><td>9.817</td><td>\(-1.061\)</td><td>\(-10.42\)</td></tr>
-      <tr><td><strong>Σ</strong></td><td><strong>73.07</strong></td><td></td><td><strong>501.42</strong></td></tr>
+      <tr><td>Bottom flange</td><td>18.00</td><td>1.00</td><td>18.00</td></tr>
+      <tr><td>Web</td><td>12.00</td><td>6.00</td><td>72.00</td></tr>
+      <tr><td>Top flange</td><td>7.50</td><td>10.75</td><td>80.625</td></tr>
+      <tr><td><strong>Σ</strong></td><td><strong>37.50</strong></td><td></td><td><strong>170.625</strong></td></tr>
     </tbody>
   </table>
-  <p>\(\bar{y} = 501.42/73.07 = 6.862\) in (6.86 in to three figures). Transfer each part to that centroidal axis with \(d_i = |\bar{y}_i - \bar{y}|\):</p>
+  <p>\(\bar{y} = 170.625/37.50 = 4.55\) in. Transfer each part to that centroidal axis with \(d_i = |\bar{y}_i - \bar{y}|\):</p>
+  <table>
+    <thead><tr><th>Part</th><th>\(I_c\) (in\(^4\))</th><th>\(d_i\) (in)</th><th>\(A_i d_i^2\)</th><th>\(I_c + A_i d_i^2\)</th></tr></thead>
+    <tbody>
+      <tr><td>Bottom flange</td><td>6.00</td><td>3.55</td><td>226.845</td><td>232.845</td></tr>
+      <tr><td>Web</td><td>64.00</td><td>1.45</td><td>25.23</td><td>89.23</td></tr>
+      <tr><td>Top flange</td><td>1.40625</td><td>6.20</td><td>288.3</td><td>289.70625</td></tr>
+      <tr><td><strong>Σ</strong></td><td></td><td></td><td></td><td><strong>611.78125</strong></td></tr>
+    </tbody>
+  </table>
   <div class="eqbox">\[
-  \begin{aligned}
-  \bar{I}_x &= 459.7 + 695.8 + 620.7 = 1776\ \text{in}^4 \\
-  \bar{I}_y &= 39.30 + 249.6 + 15.34 = 304\ \text{in}^4\quad\text{(symmetry about centerline)}.
-  \end{aligned}
+  \bar{I}_x = 232.845 + 89.23 + 289.70625 = 611.78125\ \text{in}^4.
   \]</div>
 
   <h2>How to practice</h2>
@@ -330,7 +336,7 @@
   <h2>Getting ready for Exam 3</h2>
   <p>Exam 3 is <strong>Wednesday, Dec 16, 1:00–3:00 PM</strong>; the room will be posted on Canvas—check the course site rather than relying on this page for the location. Practice exams and review problems for Chapters 6 and 9 are in the <strong>Week 15</strong> module on Canvas: <a href="https://mynu.instructure.com/courses/20760/modules#module_464899" target="_blank" rel="noopener">Week 15 module link</a>. Composite moments of inertia are excellent review for the inertia part of the exam; we are not listing specific exam items here beyond that.</p>
 
-  <p style="margin-top:1.8rem; color:var(--muted); font-size:0.88rem;">Page built Dec 3, 2026. Questions? Office hours or Canvas.</p>
+  <p style="margin-top:1.8rem; color:var(--muted); font-size:0.88rem;">Page updated Dec 5, 2026. Questions? Office hours or Canvas.</p>
 
 </article>
 
