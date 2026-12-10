@@ -219,19 +219,27 @@
 
   <p><strong>(a) \(I_x\) about the bottom edge.</strong> Subtract the hole’s base-axis value from the solid rectangle:</p>
   <div class="eqbox">\[
-  I_x = \frac{W H^3}{3} - \left(\frac{\pi r^4}{4} + \pi r^2 \bar{y}_{\text{hole}}^2\right)
-  = 2.916\times 10^7 - 3.927\times 10^6 = 2.523\times 10^7 \approx 2.52\times 10^7\ \text{mm}^4.
+  \begin{aligned}
+I_x &= \frac{W H^3}{3} - \left(\frac{\pi r^4}{4} + \pi r^2 \bar{y}_{\text{hole}}^2\right)\\
+&= 2.916\times 10^7 - 3.927\times 10^6 = 2.523\times 10^7 \approx 2.52\times 10^7\ \text{mm}^4.
+\end{aligned}
   \]</div>
 
   <p><strong>(b) \(\bar{y}\) and \(\bar{I}_x\) about the composite centroidal \(x\)-axis.</strong> From the table, \(\bar{y} = 43.7\) mm. Transfer from the base:</p>
   <div class="eqbox">\[
-  \bar{I}_x = I_x - A \bar{y}^2 = 2.523\times 10^7 - (9.543\times 10^3)(43.68)^2 = 7.023\times 10^6 \approx 7.02\times 10^6\ \text{mm}^4.
+  \begin{aligned}
+\bar{I}_x &= I_x - A \bar{y}^2 = 2.523\times 10^7 - (9.543\times 10^3)(43.68)^2\\
+&= 7.023\times 10^6 \approx 7.02\times 10^6\ \text{mm}^4.
+\end{aligned}
   \]</div>
 
   <p><strong>(c) \(\bar{I}_y\), \(\bar{x}\), and \(\bar{J}_C\).</strong> The same area-weighted sum on the \(x\)-coordinates gives \(\bar{x} = 57.4\) mm. Build \(\bar{I}_y\) about the vertical axis through \(C\), and shift the rectangle with its own area:</p>
   <div class="eqbox">\[
-  \bar{I}_y = \frac{H W^3}{12} + (1.08\times 10^4)\left(60.0-57.4\right)^2 - \left[\frac{\pi r^4}{4} + (1.26\times 10^3)(80.0-57.4)^2\right]
-  = 1.23\times 10^7\ \text{mm}^4.
+  \begin{aligned}
+\bar{I}_y &= \frac{H W^3}{12} + (1.08\times 10^4)\left(60.0-57.4\right)^2\\
+&\quad - \left[\frac{\pi r^4}{4} + (1.26\times 10^3)(80.0-57.4)^2\right]
+= 1.23\times 10^7\ \text{mm}^4.
+\end{aligned}
   \]</div>
   <div class="eqbox">\[
   \bar{J}_C = \bar{I}_x + \bar{I}_y = 7.02\times 10^6 + 1.23\times 10^7 = 1.93\times 10^7\ \text{mm}^4.
@@ -276,7 +284,10 @@
 
   <p><strong>\(I_y\) with a vertical strip.</strong> Every point on the strip shares the same \(x\):</p>
   <div class="eqbox">\[
-  I_y = \int_0^9 x^2\,y\,dx = \int_0^9 2 x^{5/2}\,dx = \frac{8748}{7} = 1249.7 \approx 1.25\times 10^3\ \text{in}^4.
+  \begin{aligned}
+I_y &= \int_0^9 x^2\,y\,dx = \int_0^9 2 x^{5/2}\,dx\\
+&= \frac{8748}{7} = 1249.7 \approx 1.25\times 10^3\ \text{in}^4.
+\end{aligned}
   \]</div>
 
   <p><strong>Common slip.</strong> Using \(dI_x = y_{\text{top}}^2\,dA\) on a vertical strip treats every point as if it were at the top edge: \(\int_0^9 (2\sqrt{x})^2(2\sqrt{x})\,dx = \int_0^9 8x^{3/2}\,dx = 777.6\) in\(^4\)—three times the true \(I_x\), because points on the strip span \(0 \le y \le 2\sqrt{x}\).</p>
@@ -308,10 +319,16 @@
 
   <p>Take moments about pin \(A\) (roller \(B_y\) is the only vertical unknown not through \(A\)):</p>
   <div class="eqbox">\[
-  \sum M_A = 0:\quad B_y(1.20) - W(0.450) = 0 \Rightarrow B_y = \frac{(5.30\times 10^2)(0.450)}{1.20} = 1.99\times 10^2\ \text{N}.
+  \begin{aligned}
+\sum M_A = 0:&\quad B_y(1.20) - W(0.450) = 0\\
+\Rightarrow&\quad B_y = \frac{(5.30\times 10^2)(0.450)}{1.20} = 1.99\times 10^2\ \text{N}.
+\end{aligned}
   \]</div>
   <div class="eqbox">\[
-  \sum F_y = 0:\quad A_y + B_y = W \Rightarrow A_y = 3.31\times 10^2\ \text{N},\qquad \sum F_x = 0:\quad A_x = 0.
+  \begin{aligned}
+\sum F_y = 0:&\quad A_y + B_y = W \Rightarrow A_y = 3.31\times 10^2\ \text{N}\\
+\sum F_x = 0:&\quad A_x = 0.
+\end{aligned}
   \]</div>
   <p>Re-check about \(B\): \(\sum M_B = 0 \Rightarrow A_y = W(1.20 - 0.450)/1.20 = (5.30\times 10^2)(0.750)/1.20 = 3.31\times 10^2\) N—the same \(A_y\). About the centroid, both \(A_y\) and \(B_y\) create moments that balance—confirming the moment point is a choice, while the pin and roller fixed which unknowns appeared.</p>
 
