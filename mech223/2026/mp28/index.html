@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MECH 223 · Muddiest Point 28 study guide (Mon Dec 7)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/latin-modern@5.2.5/400-italic.css">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #444;
+    --rule: #b31b1b;
+    --paper: #fbfaf4;
+    --panel: #f4f1e8;
+    --line: #d8d2c4;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 18px; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Latin Modern Roman", "Latin Modern Roman 10", "Computer Modern Serif",
+      "STIX Two Text", "Libertinus Serif", "Palatino Linotype", Palatino, "Times New Roman", Times, serif;
+    line-height: 1.62;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    word-spacing: normal;
+    letter-spacing: normal;
+  }
+  .article {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2.2rem 1.4rem 3.5rem;
+  }
+  .kicker {
+    font-family: "Latin Modern Roman", Palatino, serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--rule);
+    margin: 0 0 0.35rem;
+  }
+  h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 0.4rem;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-style: italic;
+    margin: 0 0 1.1rem;
+  }
+  hr.top {
+    border: 0;
+    border-top: 2.2px solid var(--rule);
+    margin: 0 0 1.25rem;
+  }
+  h2 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    margin: 1.8rem 0 0.55rem;
+    padding-bottom: 0.18rem;
+    border-bottom: 0.6px solid var(--line);
+  }
+  h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: 1.2rem 0 0.4rem;
+  }
+  p, li { margin: 0 0 0.72rem; }
+  ol, ul { padding-left: 1.35rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.6rem 0 1rem;
+    font-size: 0.92rem;
+    background: #fff;
+  }
+  th, td {
+    border: 0.6px solid var(--line);
+    padding: 0.42rem 0.55rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--panel); font-weight: 700; }
+  .eqbox {
+    background: #fff;
+    border-left: 3px solid var(--rule);
+    padding: 0.45rem 0.85rem 0.55rem;
+    margin: 0.8rem 0 1rem;
+    overflow-x: auto;
+  }
+  .eqbox .katex-display { margin: 0.35em 0; }
+  code {
+    font-family: "Latin Modern Mono", "Latin Modern Mono 10", "Courier New", monospace;
+    font-size: 0.9em;
+    background: var(--panel);
+    padding: 0.05em 0.28em;
+  }
+  .note {
+    background: var(--panel);
+    border: 0.6px solid var(--line);
+    padding: 0.7rem 0.85rem;
+    margin: 0.9rem 0 1.1rem;
+  }
+  .comments li { margin-bottom: 0.55rem; }
+  .stepbox {
+    background: #fff;
+    border: 0.6px solid var(--line);
+    padding: 0.7rem 0.9rem;
+    margin: 0.8rem 0 1rem;
+  }
+  .stepbox ol { margin: 0.4rem 0 0.2rem; padding-left: 1.5rem; }
+  .stepbox li { margin-bottom: 0.45rem; }
+  figure {
+    margin: 1rem 0 1.2rem;
+  }
+  figure img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    background: #fff;
+    border: 0.6px solid var(--line);
+  }
+  figcaption {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-top: 0.45rem;
+    font-style: italic;
+    line-height: 1.45;
+  }
+  @media print {
+    body { background: #fff; }
+    .article { max-width: none; padding: 0; }
+    figure img { break-inside: avoid; }
+  }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  details { margin: 0 0 1rem; }
+  summary { cursor: pointer; font-weight: 700; }
+</style>
+</head>
+
+<body>
+<article class="article">
+  <p class="kicker">MECH 223-002 · Fall 2026 · Week 16</p>
+  <h1>Muddiest Point 28 study guide</h1>
+  <p class="subtitle">Monday, Dec 7 — composite areas and built-up sections (moments of inertia). Short Exam 3 prep notes from Wednesday’s review are at the end.</p>
+  <hr class="top">
+
+  <p>Monday’s lecture closed the moments-of-inertia block with composite areas and built-up sections. Most of the class found the session clear; this page targets the three ideas that showed up as sticking points, plus a brief note from one response that polar moment of inertia came through clearly. Short on time? Jump to the section that matches your question; each example shows one first move on an exam-style prompt.</p>
+
+  <h2>Snapshot</h2>
+  <table>
+    <caption class="sr-only">MP28 theme counts</caption>
+    <thead><tr><th scope="col">Theme</th><th scope="col">\(n\)</th><th scope="col">Section</th></tr></thead>
+    <tbody>
+      <tr><td>Reading the prompt (\(I\), \(J\), \(k\), axis)</td><td>1</td><td>1</td></tr>
+      <tr><td>Single vs double integration</td><td>1</td><td>2</td></tr>
+      <tr><td>Supports vs moment reference point</td><td>1</td><td>3</td></tr>
+      <tr><td>Polar moment landed clearly (positive)</td><td>1</td><td>1</td></tr>
+      <tr><td>Clear / no muddy point</td><td>8</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p><em>Wednesday MP29 (Exam 3 review):</em> 9 responses — 8 clear or thanks, 1 positive note on frames-and-trusses FBD practice (see closing checklist).</p>
+
+  <h2>What you told us Monday (summarized)</h2>
+  <p>Summarized, not quoted, because this page is on the open web.</p>
+  <ul class="comments">
+    <li>Eight of you reported no muddy point or that the lecture was clear.</li>
+    <li>One of you said polar moment of inertia came through clearly.</li>
+    <li>One of you asked how pin versus roller supports relate to <em>where</em> you take moments (as opposed to where the centroid sits for weight).</li>
+    <li>One of you wanted a clearer read of MOI prompts—\(I\) versus \(J\) versus \(k\), which axis, and composite bookkeeping.</li>
+    <li>One of you asked when to set up a single integral with a strip versus a full double integral for centroids and area moments of inertia.</li>
+  </ul>
+
+  <div class="note" id="start-here">
+    <p><strong>Start here.</strong> Section 1 with Example A is the prompt-reading drill (four prompts, one shape). Section 2 with Example B is integration choice. Read Section 3 and Example C if reactions and moment points feel tangled. Finish with the self-check problems and the Exam 3 notes at the bottom.</p>
+  </div>
+
+  <h2>1. Reading a moment-of-inertia problem</h2>
+  <p>Before you integrate or open a table, decode the prompt:</p>
+  <div class="stepbox">
+    <ol>
+      <li><strong>Which quantity?</strong> \(I\) about a rectangular axis; polar \(J_O = I_x + I_y\) about the <em>same</em> point; or radius of gyration \(k = \sqrt{I/A}\).</li>
+      <li><strong>Which axis or point?</strong> A fixed edge (e.g. the base) or the composite centroidal axis (\(\bar{I}\)).</li>
+      <li><strong>Composite bookkeeping:</strong> each part’s area and centroid → part \(\bar{I}\) (or edge \(I\)) → shift with \(d\) to the target axis → sum; holes subtract with positive \(A\).</li>
+    </ol>
+  </div>
+  <p>Polar moment needs both rectangular moments about axes through the same point: \(J_O = I_x + I_y\). Part (c) of Example A does exactly that at the composite centroid \(C\).</p>
+
+
+  <h3>Example A — one shape, four prompts (mm)</h3>
+  <p>A \(120 \times 90\) mm rectangular plate has origin at the bottom-left corner. A circular hole of radius \(20\) mm is centered at \((x,y) = (80,\,55)\) mm. How you read the prompt changes the target but the composite table is shared.</p>
+
+  <figure id="fig-plate-hole">
+    <img src="img/mp28-fig3-example-a.svg" width="800" height="580" alt="Rectangular plate with a circular hole, base axis along the bottom edge, and composite centroid marked.">
+    <figcaption>Decide first whether the problem wants edge \(I_x\), centroidal \(\bar{I}\), polar \(\bar{J}\), or \(\bar{k}\)—then take only the rows you need from the same table.</figcaption>
+  </figure>
+
+  <table>
+    <caption class="sr-only">Centroid and parallel-axis table, Example A</caption>
+    <thead>
+      <tr><th>Part</th><th>\(A\) (mm\(^2\))</th><th>\(\bar{y}_i\) (mm)</th><th>\(A_i\bar{y}_i\)</th><th>\(\bar{I}\) or \(I\) about base</th><th>\(d\) to target</th><th>\(A d^2\)</th><th>Contribution</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Rectangle</td><td>\(1.08\times 10^4\)</td><td>45.0</td><td>\(4.86\times 10^5\)</td><td>\(WH^3/12 = 7.29\times 10^6\)</td><td>45</td><td>\(2.19\times 10^7\)</td><td>\(2.92\times 10^7\) mm\(^4\)</td></tr>
+      <tr><td>Hole (subtract)</td><td>\(1.26\times 10^3\)</td><td>55.0</td><td>\(-\pi r^2(55.0)=-6.91\times 10^4\)</td><td>\(\pi r^4/4 = 1.26\times 10^5\)</td><td>55</td><td>\(3.80\times 10^6\)</td><td>\(-3.93\times 10^6\) mm\(^4\)</td></tr>
+      <tr><td><strong>Net</strong></td><td><strong>\(9.54\times 10^3\)</strong></td><td><strong>\(\bar{y}=43.7\)</strong></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>(a) \(I_x\) about the bottom edge.</strong> Subtract the hole’s base-axis value from the solid rectangle:</p>
+  <div class="eqbox">\[
+  I_x = \frac{W H^3}{3} - \left(\frac{\pi r^4}{4} + \pi r^2 \bar{y}_{\text{hole}}^2\right)
+  = 2.916\times 10^7 - 3.927\times 10^6 = 2.523\times 10^7 \approx 2.52\times 10^7\ \text{mm}^4.
+  \]</div>
+
+  <p><strong>(b) \(\bar{y}\) and \(\bar{I}_x\) about the composite centroidal \(x\)-axis.</strong> From the table, \(\bar{y} = 43.7\) mm. Transfer from the base:</p>
+  <div class="eqbox">\[
+  \bar{I}_x = I_x - A \bar{y}^2 = 2.523\times 10^7 - (9.543\times 10^3)(43.68)^2 = 7.023\times 10^6 \approx 7.02\times 10^6\ \text{mm}^4.
+  \]</div>
+
+  <p><strong>(c) \(\bar{I}_y\), \(\bar{x}\), and \(\bar{J}_C\).</strong> The same area-weighted sum on the \(x\)-coordinates gives \(\bar{x} = 57.4\) mm. Build \(\bar{I}_y\) about the vertical axis through \(C\), and shift the rectangle with its own area:</p>
+  <div class="eqbox">\[
+  \bar{I}_y = \frac{H W^3}{12} + (1.08\times 10^4)\left(60.0-57.4\right)^2 - \left[\frac{\pi r^4}{4} + (1.26\times 10^3)(80.0-57.4)^2\right]
+  = 1.23\times 10^7\ \text{mm}^4.
+  \]</div>
+  <div class="eqbox">\[
+  \bar{J}_C = \bar{I}_x + \bar{I}_y = 7.02\times 10^6 + 1.23\times 10^7 = 1.93\times 10^7\ \text{mm}^4.
+  \]</div>
+
+  <p><strong>(d) Radius of gyration \(\bar{k}_x\).</strong></p>
+  <div class="eqbox">\[
+  \bar{k}_x = \sqrt{\bar{I}_x/A} = \sqrt{(7.02\times 10^6)/(9.54\times 10^3)} = 27.1\ \text{mm}.
+  \]</div>
+
+  <h2>2. Single vs double integration</h2>
+  <p>Double integration with \(dA = dx\,dy\) always works. A single integral is a shortcut when you slice the region into strips whose geometry you already understand.</p>
+  <p><strong>Centroid strips:</strong> for a vertical strip from the \(x\)-axis up to the curve, the element centroid is at \(x_{el} = x\), \(y_{el} = y/2\), and \(dA = y\,dx\).</p>
+  <p><strong>Area MOI strips:</strong> pick a strip so every point on it is at the same distance from the axis—then \(dI = (\text{dist})^2\,dA\)—or use a strip whose own \(I\) about the axis is a known rectangle result (e.g. \(dI_x = y^3/3\,dx\) for a vertical strip of height \(y\)). If neither shortcut is clean, use \(\iint r^2\,dA\) directly.</p>
+
+
+  <h3>Example B — integration choice (in)</h3>
+  <p>The region lies under \(y = 2\sqrt{x}\) from \(x = 0\) to \(x = 9\) in (equivalently \(y = h\sqrt{x/b}\) with \(b = 9\) in, \(h = 6\) in), bounded by the \(x\)-axis and the line \(x = 9\).</p>
+
+  <figure id="fig-region-b">
+    <img src="img/mp28-fig1-example-b.svg" width="840" height="540" alt="Area under y equals 2 root x with a vertical strip dx and a horizontal strip dy shown.">
+    <figcaption>For \(I_x\), a vertical strip uses \(dI_x = y^3/3\,dx\); a horizontal strip needs \(dA = (9-x)\,dy\) with \(x = y^2/4\).</figcaption>
+  </figure>
+
+  <p><strong>Area and centroid.</strong></p>
+  <div class="eqbox">\[
+  A = \int_0^9 2\sqrt{x}\,dx = 36.0\ \text{in}^2,\quad
+  \bar{x} = \frac{1}{A}\int_0^9 x(2\sqrt{x})\,dx = 5.40\ \text{in}.
+  \]</div>
+  <div class="eqbox">\[
+  \bar{y} = \frac{1}{A}\int_0^9 \frac{y}{2}\,(2\sqrt{x})\,dx = 2.25\ \text{in}.
+  \]</div>
+
+  <p><strong>\(I_x\) three ways.</strong> (1) Double integral \(\iint y^2\,dA\). (2) Vertical strip: \(dI_x = y^3/3\,dx\) with \(y = 2\sqrt{x}\):</p>
+  <div class="eqbox">\[
+  I_x = \int_0^9 \frac{(2\sqrt{x})^3}{3}\,dx = \frac{8}{3}\int_0^9 x^{3/2}\,dx = 259.2\ \text{in}^4.
+  \]</div>
+  <p>(3) Horizontal strip: \(x_{\text{right}} = 9\), \(x_{\text{left}} = y^2/4\), \(dA = (9 - y^2/4)\,dy\), integrand \(y^2\):</p>
+  <div class="eqbox">\[
+  \int_0^6 y^2\left(9 - \frac{y^2}{4}\right)\,dy = 259.2\ \text{in}^4.
+  \]</div>
+
+  <p><strong>\(I_y\) with a vertical strip.</strong> Every point on the strip shares the same \(x\):</p>
+  <div class="eqbox">\[
+  I_y = \int_0^9 x^2\,y\,dx = \int_0^9 2 x^{5/2}\,dx = \frac{8748}{7} = 1249.7 \approx 1.25\times 10^3\ \text{in}^4.
+  \]</div>
+
+  <p><strong>Common slip.</strong> Using \(dI_x = y_{\text{top}}^2\,dA\) on a vertical strip treats every point as if it were at the top edge: \(\int_0^9 (2\sqrt{x})^2(2\sqrt{x})\,dx = \int_0^9 8x^{3/2}\,dx = 777.6\) in\(^4\)—three times the true \(I_x\), because points on the strip span \(0 \le y \le 2\sqrt{x}\).</p>
+
+  <h2>3. Supports, reactions, and the moment point</h2>
+  <p>A pin tells you two force components can appear; a roller on a horizontal surface gives one force normal to the surface. Those constraints fix <em>which unknowns exist</em>, not <em>where you must take moments</em>. Any point yields a valid moment equation—choose the point where the most unknowns pass through (often the pin). The centroid, for a uniform body, is where the resultant weight acts; it is a force location, not the required moment center.</p>
+
+  <div class="note">
+    <p><strong>Going further.</strong> Everything we practise assumes uniform (homogeneous) material. If density varies over the area, the center of mass uses density-weighted integrals—for a plate of uniform thickness, \(\bar{x} = \int x\,\rho\,dA / \int \rho\,dA\) (and similarly for \(\bar{y}\)). That generalization is beyond what we work in homework and on Exam 3; you do not need new examples for it here.</p>
+  </div>
+
+  <h3>Example C — supports and moment point (N, m)</h3>
+  <p>A uniform steel L-shaped plate lies in a vertical plane: bottom leg \(1.2 \times 0.3\) m, vertical leg \(0.3 \times 0.6\) m on the left end above the bottom leg. Mass \(m = 54\) kg (\(W = 54(9.81) = 5.30\times 10^2\) N). Pin at \(A\) (left end of the bottom edge), roller at \(B\) (right end on a horizontal surface).</p>
+
+  <figure id="fig-lplate">
+    <img src="img/mp28-fig2-example-c.svg" width="820" height="520" alt="L-shaped plate with pin support at A, roller at B, and weight vector at the centroid.">
+    <figcaption>Support types set which reactions exist; the centroid only locates \(W\). Moments may be taken about \(A\), \(B\), or \(C\) and must agree.</figcaption>
+  </figure>
+
+  <table>
+    <thead><tr><th>Part</th><th>\(A\) (m\(^2\))</th><th>\(\bar{x}_i\) (m)</th><th>\(A_i\bar{x}_i\)</th></tr></thead>
+    <tbody>
+      <tr><td>Bottom leg</td><td>0.360</td><td>0.600</td><td>0.216</td></tr>
+      <tr><td>Vertical leg</td><td>0.180</td><td>0.150</td><td>0.0270</td></tr>
+      <tr><td><strong>Σ</strong></td><td><strong>0.540</strong></td><td></td><td><strong>0.243</strong></td></tr>
+    </tbody>
+  </table>
+  <p>\(\bar{x} = 0.243/0.540 = 0.450\) m from \(A\).</p>
+
+  <p>Take moments about pin \(A\) (roller \(B_y\) is the only vertical unknown not through \(A\)):</p>
+  <div class="eqbox">\[
+  \sum M_A = 0:\quad B_y(1.20) - W(0.450) = 0 \Rightarrow B_y = \frac{(5.30\times 10^2)(0.450)}{1.20} = 1.99\times 10^2\ \text{N}.
+  \]</div>
+  <div class="eqbox">\[
+  \sum F_y = 0:\quad A_y + B_y = W \Rightarrow A_y = 3.31\times 10^2\ \text{N},\qquad \sum F_x = 0:\quad A_x = 0.
+  \]</div>
+  <p>Re-check about \(B\): \(\sum M_B = 0 \Rightarrow A_y = W(1.20 - 0.450)/1.20 = (5.30\times 10^2)(0.750)/1.20 = 3.31\times 10^2\) N—the same \(A_y\). About the centroid, both \(A_y\) and \(B_y\) create moments that balance—confirming the moment point is a choice, while the pin and roller fixed which unknowns appeared.</p>
+
+  <h2>Self-check</h2>
+
+  <p><strong>Problem 1 (reading).</strong> A solid disk has radius \(30\) mm. Find \(I\) about a centroidal diameter, polar \(J\) about the center, and \(k\).</p>
+  <details><summary>Answer</summary>
+    <p>\(I = \pi r^4/4 = 6.36\times 10^5\) mm\(^4\), \(J = \pi r^4/2 = 1.27\times 10^6\) mm\(^4\), \(k = \sqrt{I/A} = 15.0\) mm.</p>
+  </details>
+
+  <p><strong>Problem 2 (strips).</strong> Find \(I_x\) about the \(x\)-axis for the region under \(y = 3\sqrt{x}\) from \(x = 0\) to \(x = 4\) in using a vertical strip.</p>
+  <details><summary>Answer</summary>
+    <p>\(A = 16.0\) in\(^2\). \(I_x = \int_0^4 (3\sqrt{x})^3/3\,dx = 576/5 = 115.2\) in\(^4\).</p>
+  </details>
+
+  <p><strong>Problem 3 (moment point).</strong> A uniform bar of length \(2.0\) m and weight \(100\) N rests on a pin at the left end and a roller at the right end (horizontal floor). Find the roller reaction.</p>
+  <details><summary>Answer</summary>
+    <p>\(\sum M_{\text{pin}} = 0 \Rightarrow B_y(2.0) = W(1.0)\Rightarrow B_y = 50.0\) N.</p>
+  </details>
+
+  <p><strong>Problem 4 (FBD).</strong> A frame member is pinned at \(P\) and \(Q\) and carries no other loads. How many unknown force magnitudes does it contribute to the frame’s equations?</p>
+  <details><summary>Answer</summary>
+    <p>One: as a two-force member it carries equal and opposite forces along line \(PQ\), so only the magnitude (tension or compression) is unknown.</p>
+  </details>
+
+  <h2>From Wednesday’s review: an FBD checklist</h2>
+  <ul>
+    <li>Name the body you are isolating; everything else becomes external.</li>
+    <li>Draw every support reaction with a consistent direction convention; pins → two components, smooth rollers → one normal force.</li>
+    <li>Two-force members carry a single force along the member axis.</li>
+    <li>At a shared pin between two members, equal-and-opposite pin forces appear on each member’s diagram.</li>
+    <li>Count unknowns versus independent equations before you solve—static determinacy first.</li>
+  </ul>
+  <p>Wednesday’s Exam 3 review was the last lecture of the term; one response called out frames-and-trusses FBD practice as especially helpful—use the checklist above when you redo those problems.</p>
+
+  <h2>Getting ready for Exam 3</h2>
+  <p>Exam 3 is <strong>Wednesday, Dec 16, 1:00–3:00 PM</strong>; the room will be posted on Canvas—check the course site rather than relying on this page for the location. Practice exams and review problems are in the <strong>Week 16</strong> module on Canvas: <a href="https://mynu.instructure.com/courses/20760/modules#module_464900" target="_blank" rel="noopener">Week 16 module link</a>. Composite areas, centroid and MOI setup, and equilibrium/FBD skills from this page are solid review topics; we are not promising particular exam items beyond that.</p>
+  <p>Thank you for a semester of Muddiest Point responses—they shaped these guides.</p>
+
+  <p style="margin-top:1.8rem; color:var(--muted); font-size:0.88rem;">Page built Dec 10, 2026. Questions? Office hours or Canvas.</p>
+
+</article>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+</body>
+</html>

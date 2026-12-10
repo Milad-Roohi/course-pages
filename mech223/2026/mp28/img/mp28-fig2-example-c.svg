@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520">
+  <rect width="820" height="520" fill="#fbfaf4"/>
+  <text x="410" y="32" text-anchor="middle" font-family="Palatino, serif" font-size="15" fill="#444">L-shaped plate: weight at the centroid, pin at A, roller at B (Example C)</text>
+  <path d="M 150 430 L 558 430 L 558 328 L 252 328 L 252 124 L 150 124 Z" fill="#f4f1e8" stroke="#1a1a1a" stroke-width="2.2"/>
+  <line x1="120" y1="458" x2="620" y2="458" stroke="#86868B" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="628" y="462" font-family="Palatino, serif" font-size="12" fill="#86868B">ground</text>
+  <polygon points="150,430 128,462 172,462" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <text x="96" y="420" text-anchor="end" font-family="Palatino, serif" font-size="14" fill="#1a1a1a">A (pin)</text>
+  <circle cx="558" cy="444" r="14" fill="#fbfaf4" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="580" y="424" font-family="Palatino, serif" font-size="14" fill="#1a1a1a">B (roller)</text>
+  <circle cx="303" cy="328" r="5" fill="#b31b1b"/>
+  <text x="314" y="320" font-family="Palatino, serif" font-size="13" fill="#b31b1b">C, x̄ = 0.45 m</text>
+  <defs>
+    <marker id="down" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#b31b1b"/>
+    </marker>
+    <marker id="up" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="right" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <line x1="303" y1="268" x2="303" y2="314" stroke="#b31b1b" stroke-width="2" marker-end="url(#down)"/>
+  <text x="310" y="262" font-family="Palatino, serif" font-size="13" fill="#b31b1b">W</text>
+  <line x1="150" y1="500" x2="150" y2="468" stroke="#1a1a1a" stroke-width="2" marker-end="url(#up)"/>
+  <text x="158" y="512" font-family="Palatino, serif" font-size="12" fill="#1a1a1a">A_y</text>
+  <line x1="150" y1="430" x2="218" y2="430" stroke="#1a1a1a" stroke-width="2" marker-end="url(#right)"/>
+  <text x="172" y="422" font-family="Palatino, serif" font-size="12" fill="#1a1a1a">A_x</text>
+  <line x1="558" y1="500" x2="558" y2="468" stroke="#1a1a1a" stroke-width="2" marker-end="url(#up)"/>
+  <text x="566" y="512" font-family="Palatino, serif" font-size="12" fill="#1a1a1a">B_y</text>
+  <text x="354" y="448" text-anchor="middle" font-family="Palatino, serif" font-size="13" fill="#444">1.2 m</text>
+  <text x="138" y="384" text-anchor="end" font-family="Palatino, serif" font-size="12" fill="#444">0.3 m</text>
+  <text x="138" y="230" text-anchor="end" font-family="Palatino, serif" font-size="12" fill="#444">0.6 m</text>
+  <text x="262" y="118" font-family="Palatino, serif" font-size="12" fill="#444">0.3 m</text>
+</svg>
