@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 540" width="840" height="540">
+  <rect width="840" height="540" fill="#fbfaf4"/>
+  <text x="420" y="36" text-anchor="middle" font-family="Palatino, serif" font-size="15" fill="#444">Region under y = 2√x, from x = 0 to x = 9 in (Example B)</text>
+  <path d="M 100 460
+           L 112 412 L 124 392 L 148 364 L 172 342 L 196 324
+           L 244 294 L 292 268 L 340 245 L 388 225 L 436 206
+           L 484 188 L 532 172
+           L 532 460 Z"
+        fill="#f4f1e8" stroke="none"/>
+  <path d="M 100 460
+           L 112 412 L 124 392 L 148 364 L 172 342 L 196 324
+           L 244 294 L 292 268 L 340 245 L 388 225 L 436 206
+           L 484 188 L 532 172"
+        fill="none" stroke="#1a1a1a" stroke-width="2.2"/>
+  <line x1="100" y1="460" x2="560" y2="460" stroke="#1a1a1a" stroke-width="1.3"/>
+  <line x1="100" y1="460" x2="100" y2="150" stroke="#1a1a1a" stroke-width="1.3"/>
+  <line x1="532" y1="172" x2="532" y2="460" stroke="#1a1a1a" stroke-width="1.3"/>
+  <text x="572" y="464" font-family="Palatino, serif" font-size="14" fill="#1a1a1a">x</text>
+  <text x="84" y="146" font-family="Palatino, serif" font-size="14" fill="#1a1a1a">y</text>
+  <text x="560" y="200" font-family="Palatino, serif" font-size="14" fill="#444" font-style="italic">y = 2√x</text>
+  <rect x="388" y="225" width="26" height="235" fill="#f4f1e8" stroke="#b31b1b" stroke-width="1.6"/>
+  <text x="401" y="214" text-anchor="middle" font-family="Palatino, serif" font-size="13" fill="#b31b1b">dx</text>
+  <text x="548" y="250" font-family="Palatino, serif" font-size="13" fill="#b31b1b">vertical strip</text>
+  <text x="548" y="268" font-family="Palatino, serif" font-size="13" fill="#b31b1b">dI_x = y³/3 dx</text>
+  <rect x="175" y="340" width="357" height="29" fill="#f4f1e8" stroke="#b31b1b" stroke-width="1.6"/>
+  <text x="250" y="359" text-anchor="middle" font-family="Palatino, serif" font-size="13" fill="#b31b1b">dy</text>
+  <text x="175" y="508" font-family="Palatino, serif" font-size="13" fill="#b31b1b">horizontal strip: dA = (9 − x) dy, x = y²/4</text>
+  <text x="96" y="478" font-family="Palatino, serif" font-size="13" fill="#444">0</text>
+  <text x="532" y="478" text-anchor="middle" font-family="Palatino, serif" font-size="13" fill="#444">9 in</text>
+  <text x="78" y="176" text-anchor="end" font-family="Palatino, serif" font-size="13" fill="#444">6 in</text>
+</svg>
