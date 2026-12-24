@@ -8,7 +8,6 @@
 ## Files
 
 - **`index.html`** — Main study guide (public, GitHub Pages)
-- **`instructor-themes-summary.md`** — Theme analysis and deployment notes (private, instructor reference)
 - **`README.md`** — This file
 
 ---
